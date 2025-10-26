@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOOD playlist</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>MOOD Playlist</h1>
+    </header>
+
+    <main>
+        <div class="big-container">
+            <div class="container">
+                <h2>WHAT DO YOU FEEL LIKE?</h2>
+                <div class="mood-buttons-container"> 
+                    <button class="mood calm-btn js-calm-btn js-feel-btn" data-mood="calm">calm</button>
+                    <button class="mood exc-btn js-exc-btn js-feel-btn" data-mood="excited">excited</button>
+                    <button class="mood love-btn js-love-btn js-feel-btn" data-mood="love">love</button>
+                    <button class="mood sad-btn js-sad-btn js-feel-btn" data-mood="sad">sad</button>
+                    <button class="mood foc-btn js-foc-btn js-feel-btn" data-mood="focus">focus</button>
+                    <button class="mood nos-btn js-nos-btn js-feel-btn" data-mood="nostalgic">nostalgic</button>
+                    <button class="mood wild-btn js-wild-btn js-feel-btn" data-mood="wild">wild</button>
+                    <button class="mood ran-btn js-ran-btn js-feel-btn" data-mood="random">random</button>
+                </div>
+
+                <p class="slogan">press play on your mood</p>
+
+            
+            </div>
+        </div>
+
+        <div class="playlists-display js-playlists-display">
+                    <div class="playlist-header-div">
+                        <h3 class="playlist-header">Your playlist:</h3>
+                    </div>
+                   
+                    <button class="close-playlist-button js-close-playlist-button">close</button>
+                    <div class="playlist js-playlist">
+                        <!--songs will be added here-->
+                    </div>
+
+                    <audio src="music/sad/hurts.mp3"></audio>
+                
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
